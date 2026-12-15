@@ -1,0 +1,269 @@
+/*!
+ * Tema Roti Pagi untuk template Creative (Start Bootstrap v7)
+ * Mengganti warna oranye bawaan (#f4623a) dengan palet cokelat roti, krem, dan gandum.
+ */
+
+/* ---------- 1. Variabel warna & font identitas Roti Pagi ---------- */
+:root {
+  --rp-cream: #f7f2ea;      /* latar halaman */
+  --rp-paper: #fffdf9;      /* latar kartu */
+  --rp-ink: #2b1d14;        /* teks utama */
+  --rp-muted: #7a6a5d;      /* teks sekunder */
+  --rp-brown: #5a3a22;      /* cokelat roti (warna utama) */
+  --rp-espresso: #2e2019;   /* panel gelap */
+  --rp-wheat: #e3c48c;      /* aksen gandum */
+  --rp-line: #e6dccd;       /* garis tipis */
+  --rp-radius: 24px;
+  --bs-primary: #5a3a22;
+  --bs-primary-rgb: 90, 58, 34;
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+}
+
+html { scroll-padding-top: 5.5rem; }
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--rp-cream);
+  color: var(--rp-ink);
+  letter-spacing: -0.01em;
+}
+a { color: var(--rp-brown); }
+em { font-style: italic; }
+.text-white-75 { color: rgba(255, 255, 255, 0.78) !important; }
+.text-cream { color: var(--rp-cream) !important; }
+.text-cream-75 { color: rgba(247, 242, 234, 0.75); line-height: 1.7; }
+
+.display-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 350;
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+.display-title em { color: var(--rp-brown); font-weight: 300; }
+.text-cream.display-title em, .panel-dark .display-title em { color: var(--rp-wheat); }
+.lead-muted { color: var(--rp-muted); font-size: 1.05rem; line-height: 1.7; }
+
+/* judul section: judul di tengah + garis pembatas (gaya template Creative) */
+.section-head { text-align: center; margin-bottom: 3rem; }
+.section-title { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(2.2rem, 4vw, 3.2rem); color: var(--rp-espresso); letter-spacing: -0.01em; margin: 0; }
+.section-head hr.divider { background-color: var(--rp-brown); margin: 1.25rem auto 1.5rem; }
+.section-sub { color: var(--rp-muted); font-size: 1.1rem; max-width: 46rem; margin: 0 auto; }
+.section-head-light .section-title { color: var(--rp-cream); }
+.section-head-light hr.divider { background-color: var(--rp-wheat); }
+.display-sm { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+
+.eyebrow { display: inline-flex; align-items: center; gap: .55rem; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--rp-wheat); display: inline-block; }
+.eyebrow-light { color: rgba(255, 255, 255, .85); margin-bottom: 1.25rem; }
+.eyebrow-wheat { color: var(--rp-wheat); }
+
+/* ---------- 2. Tombol pill (pengganti .btn-primary oranye) ---------- */
+.btn-pill {
+  display: inline-flex; align-items: center; gap: .75rem;
+  border-radius: 999px; padding: .55rem .6rem .55rem 1.4rem;
+  font-weight: 500; font-size: .95rem; border: 0;
+  transition: transform .2s ease, background-color .2s ease;
+}
+.btn-pill:hover { transform: translateY(-2px); }
+.btn-arrow {
+  width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.btn-pill-light { background: var(--rp-paper); color: var(--rp-ink); }
+.btn-pill-light .btn-arrow { background: var(--rp-espresso); color: var(--rp-wheat); }
+.btn-pill-light:hover { background: #fff; color: var(--rp-ink); }
+.btn-pill-dark { background: var(--rp-espresso); color: var(--rp-cream); padding-top: .7rem; padding-bottom: .7rem; }
+.btn-pill-dark .btn-arrow { background: var(--rp-wheat); color: var(--rp-espresso); }
+.btn-pill-dark:hover { background: var(--rp-brown); color: #fff; }
+.btn-pill-dark:disabled { background: var(--rp-muted); color: #fff; }
+.btn-pill-wa { background: var(--rp-espresso); color: var(--rp-cream); padding: .75rem 1.4rem; }
+.btn-pill-wa i { color: #7ad69a; font-size: 1.1rem; }
+.btn-pill-wa:hover { background: #1f8a4c; color: #fff; }
+.btn-pill-wa:hover i { color: #fff; }
+
+/* ---------- 3. Navbar (#mainNav bawaan Creative) ---------- */
+#mainNav { transition: background-color .25s ease, box-shadow .25s ease, padding .25s ease; }
+#mainNav .navbar-brand {
+  display: flex; align-items: center; gap: .6rem;
+  font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 1.35rem;
+  color: #fff; letter-spacing: -0.01em;
+}
+#mainNav .brand-logo { width: 38px; height: 38px; }
+#mainNav .navbar-toggler { border-color: rgba(255,255,255,.4); background: rgba(255,255,255,.85); }
+#mainNav .nav-pill {
+  background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .25);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-radius: 999px; padding: .3rem .5rem;
+}
+#mainNav .nav-link { color: rgba(255,255,255,.9); font-size: .93rem; font-weight: 500; padding: .45rem 1rem !important; border-radius: 999px; }
+#mainNav .nav-link:hover, #mainNav .nav-link.active { color: var(--rp-espresso); background: var(--rp-wheat); }
+#mainNav .dropdown-menu {
+  border: 1px solid var(--rp-line); border-radius: 18px; padding: .5rem;
+  box-shadow: 0 18px 40px rgba(46, 32, 25, .14); margin-top: .6rem !important; min-width: 15rem;
+}
+#mainNav .dropdown-item { border-radius: 12px; padding: .6rem .85rem; font-size: .92rem; color: var(--rp-ink); }
+#mainNav .dropdown-item i { color: var(--rp-brown); margin-right: .35rem; }
+#mainNav .dropdown-item:hover, #mainNav .dropdown-item.active, #mainNav .dropdown-item:active { background: var(--rp-cream); color: var(--rp-brown); }
+/* navbar saat di-scroll (kelas .navbar-shrink dari scripts.js Creative) */
+#mainNav.navbar-shrink { background: rgba(247, 242, 234, .92); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--rp-line); }
+#mainNav.navbar-shrink .navbar-brand { color: var(--rp-espresso); }
+#mainNav.navbar-shrink .nav-pill { background: var(--rp-paper); border-color: var(--rp-line); }
+#mainNav.navbar-shrink .nav-link { color: var(--rp-ink); }
+#mainNav.navbar-shrink .nav-link:hover, #mainNav.navbar-shrink .nav-link.active { color: var(--rp-espresso); background: var(--rp-wheat); }
+#mainNav.navbar-shrink @media (max-width: 991.98px) {
+  #mainNav { background: rgba(247, 242, 234, .96); }
+  #mainNav .navbar-brand { color: var(--rp-espresso); }
+  #mainNav .nav-pill { background: transparent; border: 0; border-radius: 18px; }
+  #mainNav .nav-link { color: var(--rp-ink); }
+}
+
+/* ---------- 4. Jumbotron (.masthead bawaan Creative) ---------- */
+header.masthead {
+  padding-top: 10rem; padding-bottom: calc(10rem - 4.5rem);
+  background:
+    linear-gradient(180deg, rgba(46, 32, 25, .6) 0%, rgba(46, 32, 25, .5) 45%, rgba(46, 32, 25, .88) 100%),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=2000&q=80");
+  background-position: center; background-repeat: no-repeat; background-size: cover;
+  border-radius: 0 0 var(--rp-radius) var(--rp-radius);
+}
+header.masthead h1 {
+  font-family: "Fraunces", Georgia, serif; font-weight: 350;
+  font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.05; letter-spacing: -0.03em;
+}
+header.masthead h1 em { color: var(--rp-wheat); font-weight: 300; }
+header.masthead p { font-size: 1.1rem; font-weight: 300; }
+header.masthead h1, header.masthead p { text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
+hr.divider { height: .2rem; max-width: 3.25rem; margin: 1.5rem auto; background-color: var(--rp-wheat); opacity: 1; border: 0; }
+@media (min-width: 992px) {
+  header.masthead { height: 100vh; min-height: 40rem; padding-top: 4.5rem; padding-bottom: 0; }
+  header.masthead p { font-size: 1.15rem; }
+}
+
+/* ---------- 5. Section umum ---------- */
+.page-section { padding: 7rem 0; }
+.page-section.pt-0 { padding-top: 0; }
+
+/* Tentang Kami */
+.photo-card { position: relative; border-radius: var(--rp-radius); overflow: hidden; min-height: 26rem; }
+.photo-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(46,32,25,.85)); }
+.photo-card-caption { position: absolute; left: 1.75rem; right: 1.75rem; bottom: 1.5rem; z-index: 1; color: #fff; }
+.photo-card-caption p { font-family: "Fraunces", Georgia, serif; font-size: 1.25rem; line-height: 1.35; margin-bottom: .75rem; }
+.photo-card-caption span { font-size: .85rem; color: rgba(255,255,255,.85); }
+.photo-card-caption i { color: var(--rp-wheat); }
+.service-card { background: var(--rp-paper); border: 1px solid var(--rp-line); border-radius: 20px; padding: 1.5rem; height: 100%; }
+.service-card h3 { font-size: 1.1rem; font-weight: 600; margin: 1rem 0 .4rem; }
+.service-card p { color: var(--rp-muted); font-size: .93rem; margin: 0; line-height: 1.6; }
+.service-icon { width: 2.8rem; height: 2.8rem; border-radius: 50%; background: var(--rp-cream); color: var(--rp-brown); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; border: 1px solid var(--rp-line); }
+.hours-card { background: var(--rp-espresso); color: var(--rp-cream); border-radius: var(--rp-radius); padding: 2rem; }
+.hours-list { list-style: none; padding: 0; margin: 1.5rem 0; }
+.hours-list li { display: flex; justify-content: space-between; padding: .85rem 0; border-bottom: 1px solid rgba(247, 242, 234, .12); }
+.hours-list span { color: rgba(247, 242, 234, .7); }
+.hours-list strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 1.15rem; }
+.hours-note { font-size: .85rem; color: rgba(247, 242, 234, .7); margin: 0; }
+.hours-note i { color: var(--rp-wheat); }
+.map-card { position: relative; border-radius: var(--rp-radius); overflow: hidden; min-height: 20rem; border: 1px solid var(--rp-line); background: var(--rp-paper); }
+.map-card iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: sepia(.25) saturate(.9); }
+.map-chip { position: absolute; left: 1rem; bottom: 1rem; background: var(--rp-paper); border-radius: 999px; padding: .55rem 1rem; font-size: .88rem; box-shadow: 0 8px 24px rgba(46,32,25,.18); }
+.map-chip i { color: var(--rp-brown); }
+
+/* Panel gelap Kue Custom */
+.panel-dark { background: var(--rp-espresso); border-radius: 32px; padding: 3.5rem; }
+.chip-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { border: 1px solid rgba(227, 196, 140, .45); color: var(--rp-wheat); border-radius: 999px; padding: .4rem .9rem; font-size: .85rem; }
+.img-card { position: relative; border-radius: 20px; overflow: hidden; }
+.img-card img { width: 100%; height: 15rem; object-fit: cover; display: block; }
+.glass-note {
+  position: absolute; right: 1rem; top: 1rem; display: flex; flex-direction: column;
+  background: rgba(46, 32, 25, .55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: .7rem 1rem; color: #fff;
+}
+.glass-note span { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.75); }
+.glass-note strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 1.6rem; color: var(--rp-wheat); }
+
+/* Kartu formulir */
+.form-card { background: var(--rp-paper); border-radius: 24px; padding: 2.25rem; }
+.form-card-light { border: 1px solid var(--rp-line); box-shadow: 0 24px 60px rgba(46, 32, 25, .06); }
+.form-title { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 1.6rem; margin-bottom: .25rem; }
+.form-sub { color: var(--rp-muted); font-size: .88rem; margin-bottom: 1.5rem; }
+.form-label { font-size: .85rem; font-weight: 500; color: var(--rp-ink); margin-bottom: .4rem; }
+.form-control, .form-select { border-radius: 14px; border: 1px solid var(--rp-line); background-color: var(--rp-cream); padding: .75rem 1rem; font-size: .95rem; }
+.form-control:focus, .form-select:focus { border-color: var(--rp-brown); box-shadow: 0 0 0 .2rem rgba(90, 58, 34, .15); background-color: #fff; }
+.choice-row { display: flex; gap: .75rem; }
+.choice { flex: 1; text-align: center; border: 1px solid var(--rp-line); background: var(--rp-cream); border-radius: 14px; padding: .75rem 1rem; cursor: pointer; font-size: .95rem; transition: all .2s ease; }
+.choice i { color: var(--rp-brown); margin-right: .25rem; }
+.btn-check:checked + .choice { background: var(--rp-espresso); color: var(--rp-cream); border-color: var(--rp-espresso); }
+.btn-check:checked + .choice i { color: var(--rp-wheat); }
+.btn-check:focus-visible + .choice { box-shadow: 0 0 0 .2rem rgba(90, 58, 34, .25); }
+
+/* Langkah pemesanan online */
+.step-list { list-style: none; padding: 0; margin: 2rem 0 0; }
+.step-list li { display: flex; gap: 1.1rem; padding: 1.1rem 0; border-top: 1px solid var(--rp-line); }
+.step-list li > span { font-family: ui-monospace, Menlo, monospace; font-size: .8rem; color: var(--rp-brown); padding-top: .2rem; }
+.step-list strong { font-weight: 600; }
+.step-list p { color: var(--rp-muted); margin: .2rem 0 0; font-size: .93rem; }
+
+/* Hampers */
+.hamper-card { background: var(--rp-paper); border: 1px solid var(--rp-line); border-radius: var(--rp-radius); overflow: hidden; height: 100%; display: flex; flex-direction: column; }
+.hamper-img { position: relative; }
+.hamper-img img { width: 100%; height: 16rem; object-fit: cover; display: block; }
+.hamper-tag { position: absolute; left: 1rem; top: 1rem; background: var(--rp-paper); border-radius: 999px; padding: .35rem .85rem; font-size: .8rem; font-weight: 500; }
+.hamper-body { padding: 1.75rem; display: flex; flex-direction: column; flex: 1; }
+.hamper-body h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 1.55rem; margin: 0; }
+.price { font-family: "Fraunces", Georgia, serif; font-size: 1.4rem; color: var(--rp-brown); white-space: nowrap; }
+.hamper-label { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rp-muted); margin: 1.25rem 0 .5rem; }
+.hamper-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: .45rem 1rem; }
+.hamper-list li { font-size: .93rem; padding-left: 1.2rem; position: relative; }
+.hamper-list li::before { content: ""; position: absolute; left: 0; top: .55rem; width: 6px; height: 6px; border-radius: 50%; background: var(--rp-wheat); }
+.hamper-body .btn-pill-wa { margin-top: auto; align-self: flex-start; }
+
+/* ---------- 6. Daftar Produk (#portfolio bawaan Creative) ---------- */
+#produk { padding-bottom: 0; }
+#produk .produk-head { padding-bottom: 2.5rem; }
+#produk .container-fluid, #produk .container-sm, #produk .container-md { max-width: 1920px; }
+#produk .portfolio-box { position: relative; display: block; overflow: hidden; }
+#produk .portfolio-box img { width: 100%; aspect-ratio: 10 / 7; object-fit: cover; transition: transform .5s ease; }
+#produk .portfolio-box .portfolio-box-caption {
+  display: flex; align-items: flex-start; flex-direction: column; justify-content: flex-end;
+  text-align: left; position: absolute; inset: 0; padding: 1.5rem;
+  color: #fff; opacity: 1;
+  background: linear-gradient(180deg, rgba(46, 32, 25, 0) 50%, rgba(46, 32, 25, .82) 100%);
+  transition: background .3s ease;
+}
+#produk .portfolio-box .portfolio-box-caption .project-category {
+  background: var(--rp-wheat); color: var(--rp-espresso); font-weight: 600;
+  font-size: .85rem; border-radius: 999px; padding: .25rem .75rem; margin-bottom: .5rem;
+}
+#produk .portfolio-box .portfolio-box-caption .project-name { font-family: "Fraunces", Georgia, serif; font-size: 1.5rem; }
+#produk .portfolio-box:hover img { transform: scale(1.05); }
+#produk .portfolio-box:hover .portfolio-box-caption { background: linear-gradient(180deg, rgba(46, 32, 25, .25) 0%, rgba(46, 32, 25, .9) 100%); }
+
+/* ---------- 7. Footer ---------- */
+.footer-rp { background: var(--rp-espresso); color: var(--rp-cream); padding: 4.5rem 0 2rem; margin-top: 0; }
+.footer-brand { display: inline-flex; align-items: center; gap: .6rem; font-family: "Fraunces", Georgia, serif; font-size: 1.6rem; color: var(--rp-cream); text-decoration: none; }
+.footer-brand img { width: 42px; height: 42px; }
+.footer-rp h4 { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--rp-wheat); margin-bottom: 1rem; font-weight: 500; }
+.footer-text { color: rgba(247, 242, 234, .72); font-size: .93rem; line-height: 1.7; margin-top: .75rem; }
+.footer-list { list-style: none; padding: 0; margin: 0; color: rgba(247, 242, 234, .72); font-size: .93rem; }
+.footer-list li { margin-bottom: .55rem; }
+.footer-list a, .footer-text a { color: rgba(247, 242, 234, .9); text-decoration: none; }
+.footer-list i, .footer-text i { color: var(--rp-wheat); margin-right: .3rem; }
+.social-row { display: flex; gap: .5rem; flex-wrap: wrap; }
+.social-row a { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid rgba(247, 242, 234, .25); display: inline-flex; align-items: center; justify-content: center; color: var(--rp-cream); text-decoration: none; transition: all .2s ease; }
+.social-row a:hover { background: var(--rp-wheat); color: var(--rp-espresso); border-color: var(--rp-wheat); }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; border-top: 1px solid rgba(247, 242, 234, .12); margin-top: 3rem; padding-top: 1.5rem; font-size: .82rem; color: rgba(247, 242, 234, .55); }
+
+/* ---------- 8. Notifikasi formulir ---------- */
+.toast-ok { background: var(--rp-espresso); color: var(--rp-cream); }
+.toast-err { background: #7a2e2e; color: #fff; }
+.toast-ok .btn-close, .toast-err .btn-close { filter: invert(1); }
+
+/* ---------- 9. Responsif ---------- */
+@media (max-width: 991.98px) {
+  .page-section { padding: 5rem 0; }
+  .panel-dark { padding: 2rem 1.5rem; border-radius: 24px; }
+  .form-card { padding: 1.5rem; }
+  .hamper-list { grid-template-columns: 1fr; }
+}
